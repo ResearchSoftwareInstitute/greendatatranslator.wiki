@@ -3,7 +3,7 @@
 ## 
 If you are a researcher or developer working on software for the Green Team Data Translator hackathon on May 9-11, 2017 at NIH, you need to update your progress on GitHub very regularly prior to the April 28, 2017 Code Freeze. 
 
-It only takes ~30 seconds once you know how (takes longer the first time).  Here's how:
+It only takes ~30 seconds once you know how (though it takes longer the first time through).  Here's how:
 
 1.
 
