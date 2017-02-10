@@ -51,9 +51,9 @@ Select the _Update Comment_ button as shown to save your edits:
 
 7.
 
-In 5-10 minutes, this update should automatically show up here so the GI Venture PIs can quickly and daily monitor the software development progress prior to the Code Freeze on Aug 26, 2015:
+In 5-10 minutes, this update should automatically show up here so the Data Translator principals can quickly and daily monitor the software development progress prior to the Code Freeze on Apr 28, 2017:
 
-[CLICK HERE FOR THE GREEN TEAM DATA TRANSLATOR %COMPLETE DASHBOARD VIEW OF ALL TASKS](http://distribution.hydroshare.org/rayi/greendatatranslator/) 
+[CLICK HERE FOR THE GREEN TEAM DATA TRANSLATOR %COMPLETE DASHBOARD VIEW OF ALL TASKS](http://datatranslator.org/) 
 
 
 Note that this same link is included in the first comment area of the GitHub issue you just edited.
