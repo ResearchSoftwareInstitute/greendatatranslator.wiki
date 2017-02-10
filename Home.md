@@ -35,7 +35,7 @@ Select the pencil icon to edit the "percent complete" value as shown:
 
 5.
 
-Edit the two-digit number immediately preceding the "percent complete" text. It is important to leave everything else exactly formatted as _* nn percent complete_ (i.e. asterisk, space, 2 or 3 digit number, space, percent complete) otherwise the software that mines this value from the GitHub page may not work.
+Edit the two-digit number immediately preceding the "percent complete" text. It is important to leave everything else exactly formatted as _* nn percent complete_ (i.e. hyphen, space, 2 or 3 digit number, space, percent complete) otherwise the software that mines this value from the GitHub page may not work.
 
 **NOTE: The value you provide for percent complete is subjective and is just your best unscientific guess of how much % complete your task is.**
  
